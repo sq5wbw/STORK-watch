@@ -1,0 +1,15 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-17",
+  "file": "STORK-Watch-0.5.1.bin",
+  "size": 2568448,
+  "md5": "3fdce73f346876b32518ed13f9025b8b",
+  "notes": [
+    "Settings, main screen and Move side by side: swipe right or left",
+    "Brightness, volume, vibration and firmware updates in Settings",
+    "Move to N, E, S, W or 0°, 45°, 90°",
+    "Voice messages",
+    "Turn off? after holding the red key; automatic power off after 5 minutes without STORK°",
+    "Smoother screen: Wi-Fi and STORK° on their own core"
+  ]
+}
