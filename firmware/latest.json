@@ -1,12 +1,12 @@
 {
-  "version": "0.5.4",
+  "version": "0.5.5",
   "date": "2026-12-17",
-  "file": "STORK-Watch-0.5.4.bin",
-  "size": 2571712,
-  "md5": "17e06aa3c28fe3e4192d103e8b368eb8",
+  "file": "STORK-Watch-0.5.5.bin",
+  "size": 2577616,
+  "md5": "8fbfa01a1c055dea989d798ee9efe358",
   "notes": [
-    "Yellow key selects Azimuth, blue key Elevation",
-    "After a move the button offers Park",
-    "Smoother orange light at the end of the pages"
+    "Updates no longer crash the watch",
+    "Wi-Fi signal on the welcome screen",
+    "Goodbye screen when the watch turns off"
   ]
 }
