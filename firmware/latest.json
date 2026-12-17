@@ -1,11 +1,11 @@
 {
-  "version": "0.5.2",
+  "version": "0.5.3",
   "date": "2026-12-17",
-  "file": "STORK-Watch-0.5.2.bin",
-  "size": 2569376,
-  "md5": "b2e22e92c65b51136aac51a20d87d3a4",
+  "file": "STORK-Watch-0.5.3.bin",
+  "size": 2571136,
+  "md5": "3e84d80a5801a6c2507827d4bc070078",
   "notes": [
-    "Smoother screen: only the parts that change are sent to the display",
-    "The screen no longer dims or switches off by itself (the red key does)"
+    "Updates no longer restart the watch halfway",
+    "Faster, smoother running bar"
   ]
 }
