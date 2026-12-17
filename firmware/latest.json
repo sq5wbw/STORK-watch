@@ -1,11 +1,12 @@
 {
-  "version": "0.5.3",
+  "version": "0.5.4",
   "date": "2026-12-17",
-  "file": "STORK-Watch-0.5.3.bin",
-  "size": 2571136,
-  "md5": "3e84d80a5801a6c2507827d4bc070078",
+  "file": "STORK-Watch-0.5.4.bin",
+  "size": 2571712,
+  "md5": "17e06aa3c28fe3e4192d103e8b368eb8",
   "notes": [
-    "Updates no longer restart the watch halfway",
-    "Faster, smoother running bar"
+    "Yellow key selects Azimuth, blue key Elevation",
+    "After a move the button offers Park",
+    "Smoother orange light at the end of the pages"
   ]
 }
