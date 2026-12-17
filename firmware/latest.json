@@ -1,12 +1,11 @@
 {
-  "version": "0.5.5",
+  "version": "0.5.6",
   "date": "2026-12-17",
-  "file": "STORK-Watch-0.5.5.bin",
-  "size": 2577616,
-  "md5": "8fbfa01a1c055dea989d798ee9efe358",
+  "file": "STORK-Watch-0.5.6.bin",
+  "size": 2581664,
+  "md5": "9184fb67d938f3078a3eea6691635030",
   "notes": [
-    "Updates no longer crash the watch",
-    "Wi-Fi signal on the welcome screen",
-    "Goodbye screen when the watch turns off"
+    "Smoother orange light, without bands",
+    "Sharper Wi-Fi icon on the welcome screen"
   ]
 }
