@@ -1,12 +1,12 @@
 {
-  "version": "0.5.8",
+  "version": "0.5.9",
   "date": "2026-12-18",
-  "file": "STORK-Watch-0.5.8.bin",
-  "size": 2621168,
-  "md5": "d7d2d0c118111e4c8eff6cb0f7960fe2",
+  "file": "STORK-Watch-0.5.9.bin",
+  "size": 2717840,
+  "md5": "93c06ea880d04a2ce168c99611bcd693",
   "notes": [
-    "Fine set: double-tap or hold a card to set Azimuth / Elevation precisely",
-    "Voice welcome on the welcome screen",
-    "Lighter start-up animation"
+    "Smooth rings on the edge, both always shown",
+    "Voice: STORK disconnected",
+    "Settings page like STORK°'s: clear fields, info icons, Cancel"
   ]
 }
