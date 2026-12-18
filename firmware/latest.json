@@ -1,11 +1,12 @@
 {
-  "version": "0.5.7",
-  "date": "2026-12-17",
-  "file": "STORK-Watch-0.5.7.bin",
-  "size": 2582864,
-  "md5": "a1831eb27ad57e021cb1dc5d16c090c3",
+  "version": "0.5.8",
+  "date": "2026-12-18",
+  "file": "STORK-Watch-0.5.8.bin",
+  "size": 2621168,
+  "md5": "d7d2d0c118111e4c8eff6cb0f7960fe2",
   "notes": [
-    "Gentle start-up animation",
-    "Smoother update screens"
+    "Fine set: double-tap or hold a card to set Azimuth / Elevation precisely",
+    "Voice welcome on the welcome screen",
+    "Lighter start-up animation"
   ]
 }
